@@ -31,8 +31,12 @@ Add this to the project's `.claude/settings.json`:
 Each person then installs it once, from the project folder:
 
 ```sh
+claude plugin marketplace add kdblocher/claude-guidance
 claude plugin install guidance@claude-guidance --scope project
 ```
+
+The install command alone fails with "not found in marketplace" until the first command has run. Neither command
+needs a GitHub login.
 
 ## Updates
 
