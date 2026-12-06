@@ -1,0 +1,14 @@
+{
+  "name": "claude-guidance",
+  "owner": {
+    "name": "kdblocher"
+  },
+  "description": "Shared Claude Code rules for writing, planning and agent work.",
+  "plugins": [
+    {
+      "name": "guidance",
+      "source": "./",
+      "description": "Shared rules for writing, planning and agent work."
+    }
+  ]
+}

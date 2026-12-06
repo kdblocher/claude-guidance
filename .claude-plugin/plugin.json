@@ -1,0 +1,6 @@
+{
+  "name": "guidance",
+  "description": "Shared rules for writing, planning and agent work. Core rules load at session start; commit messages, write-ups, agent instructions and planning docs load as skills when the task matches.",
+  "author": { "name": "kdblocher" },
+  "repository": "https://github.com/kdblocher/claude-guidance"
+}
