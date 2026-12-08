@@ -27,6 +27,17 @@ Load the matching skill before these tasks:
 - Test a hypothesis on a small stratified sample first. Widen only if the sample is inconclusive, and ask before any
   bulk pull from shared systems.
 
+## Finishing a feature
+
+Before you call a feature done, review it and clean it up in its own commit:
+
+1. Read the whole diff as a reviewer, not only the parts you remember writing.
+2. Check every caller of each function, type or file you changed.
+3. Look for duplication, dead code, unclear names, comments that no longer match, and leftover debug output.
+4. Run `/code-review` and `/simplify` on the diff when the session offers them.
+5. Fix the findings, run the tests, and commit the fixes as one cleanup commit.
+6. In your reply, list what the review found and what you fixed. Say so if it found nothing.
+
 ## Writing for people
 
 ### Accuracy

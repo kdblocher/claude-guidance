@@ -4,7 +4,7 @@ A Claude Code plugin with shared rules for writing, planning and agent work.
 
 | Part | Loads | Contents |
 |---|---|---|
-| `core.md` | At session start, via a `SessionStart` hook | Restraint, working style, writing for people |
+| `core.md` | At session start, via a `SessionStart` hook | Restraint, working style, finishing a feature, writing for people |
 | `skills/commit-messages` | When writing a commit message | Titles, today → problem → fix bodies, performance commits |
 | `skills/writeups` | When writing an investigation, bug report or verdict | Shapes for each, editing someone else's draft |
 | `skills/agent-instructions` | When writing prompts, CLAUDE.md, memories or skills | Sentence rules, skill design |
